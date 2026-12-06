@@ -1,13 +1,13 @@
 # THRIFT DAKAITS — Premium Branded Thrift & Streetwear
 
-[![GitHub Pages](https://img.shields.io/badge/Live%20Site-GitHub%20Pages-1226aa?style=for-the-badge&logo=github)](https://pr1ncx.github.io/thrift-dakaits/)
+[![GitHub Pages](https://img.shields.io/badge/Live%20Site-GitHub%20Pages-1226aa?style=for-the-badge&logo=github)](https://pr1ncx.github.io/cc-task/)
 [![Live Demo](https://img.shields.io/badge/Live%20Demo-Vercel-black?style=for-the-badge&logo=vercel)](https://thrift-dakaits.vercel.app/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge)](https://opensource.org/licenses/MIT)
 
 > **"Give Clothes A Second Chance."**  
 > An archival e-commerce experience curated for rare streetwear and iconic 90s–2000s vintage apparel. Built with interactive 3D WebGL visuals, real-time pendulum physics, and high-density archival spec sheets.
 
-🔗 **GitHub Pages:** [https://pr1ncx.github.io/thrift-dakaits/](https://pr1ncx.github.io/thrift-dakaits/)  
+🔗 **GitHub Pages:** [https://pr1ncx.github.io/cc-task/](https://pr1ncx.github.io/cc-task/)  
 🔗 **Vercel Deployment:** [https://thrift-dakaits.vercel.app/](https://thrift-dakaits.vercel.app/)
 
 ---
@@ -53,8 +53,8 @@
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/Pr1ncx/thrift-dakaits.git
-   cd thrift-dakaits
+   git clone https://github.com/Pr1ncx/cc-task.git
+   cd cc-task
    ```
 
 2. **Serve locally:**
@@ -74,7 +74,7 @@
 
 ## 🌐 Live Links
 
-- **GitHub Pages:** 👉 **[https://pr1ncx.github.io/thrift-dakaits/](https://pr1ncx.github.io/thrift-dakaits/)**
+- **GitHub Pages:** 👉 **[https://pr1ncx.github.io/cc-task/](https://pr1ncx.github.io/cc-task/)**
 - **Vercel:** 👉 **[https://thrift-dakaits.vercel.app/](https://thrift-dakaits.vercel.app/)**
 
 ---

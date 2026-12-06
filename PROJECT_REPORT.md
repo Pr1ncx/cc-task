@@ -277,7 +277,7 @@ Cloud deployment replaces traditional single-server hosting with distributed ser
 1. **Repository Setup:** Local Git repository initialized on branch `main` and verified with clean staging via `.gitignore`.
 2. **GitHub Remote Synchronization:** Remote repository created and authenticated using the GitHub CLI (`gh`):
    ```bash
-   git remote add origin https://github.com/Pr1ncx/thrift-dakaits.git
+   git remote add origin https://github.com/Pr1ncx/cc-task.git
    git push -u origin main
    ```
 3. **Cloud Build & Edge Linking:** Project connected to Vercel's global edge network via git integration.
@@ -288,8 +288,9 @@ Cloud deployment replaces traditional single-server hosting with distributed ser
 ### Project Deployment Details
 - **Hosting Platform:** Vercel Global Edge Network
 - **Deployment Status:** Active & Deployed
-- **Live Website URL:** [https://thrift-dakaits.vercel.app/](https://thrift-dakaits.vercel.app/)
-- **GitHub Repository:** [https://github.com/Pr1ncx/thrift-dakaits](https://github.com/Pr1ncx/thrift-dakaits)
+- **GitHub Pages URL:** [https://pr1ncx.github.io/cc-task/](https://pr1ncx.github.io/cc-task/)
+- **Vercel URL:** [https://thrift-dakaits.vercel.app/](https://thrift-dakaits.vercel.app/)
+- **GitHub Repository:** [https://github.com/Pr1ncx/cc-task](https://github.com/Pr1ncx/cc-task)
 - **Deployment Date:** 1 November 2026
 - **Continuous Integration:** Automated Git Push-to-Deploy
 
@@ -326,5 +327,7 @@ The following official documentation, academic papers, and technical specificati
 - **NIST Cloud Computing Standards:** [https://www.nist.gov/itl/cloud-computing](https://www.nist.gov/itl/cloud-computing)
 
 ### Official Project Links
-- **Live Deployment URL:** [https://thrift-dakaits.vercel.app/](https://thrift-dakaits.vercel.app/)
-- **GitHub Repository:** [https://github.com/Pr1ncx/thrift-dakaits](https://github.com/Pr1ncx/thrift-dakaits)
+- **GitHub Pages URL:** [https://pr1ncx.github.io/cc-task/](https://pr1ncx.github.io/cc-task/)
+- **Vercel Deployment URL:** [https://thrift-dakaits.vercel.app/](https://thrift-dakaits.vercel.app/)
+- **GitHub Repository:** [https://github.com/Pr1ncx/cc-task](https://github.com/Pr1ncx/cc-task)
+
